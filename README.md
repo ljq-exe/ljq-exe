@@ -20,7 +20,7 @@ I am a software engineering student focused on backend systems and software arch
 name:      Phạm Ngọc Minh Quân (Lucas) or Roy
 role:      Software Engineering Student
 base:      Da Nang, Vietnam
-system:    Fedora Linux · Niri
+OS:    Fedora Linux · Windows 11 · Kali(VM)
 focus:     backend · full-stack 
 interests: cybersecurity · open source · machine learning
 ```
