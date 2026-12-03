@@ -12,7 +12,7 @@
 
 <img align="right" width="130" src="./typpingcat.gif" alt="Typing cat" />
 
-I am a software engineering student focused on backend systems and software architecture. I like understanding how software works beneath the abstractions, and I build projects to test and deepen that understanding.
+I am a software engineering student. I like understanding how software works beneath the abstractions, and I build projects to test and deepen that understanding.
 
 <br clear="right"/>
 
