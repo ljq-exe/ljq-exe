@@ -35,7 +35,7 @@ interests: cybersecurity · open source · machine learning
 
 <img src="https://skillicons.dev/icons?i=js,ts,java,python,html,css&theme=dark" alt="Languages" />
 
-**Frameworks & Runtime**
+**Frameworks & Runtime** bruh
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,spring&theme=dark" alt="Frameworks and runtime" />
 
