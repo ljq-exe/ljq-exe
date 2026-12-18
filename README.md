@@ -18,7 +18,7 @@ I am a software engineering student. I like understanding how software works ben
 
 ```yaml
 name:      Phạm Ngọc Minh Quân (Lucas) or Roy
-role:      Software Engineering Studenttt
+role:      Software Engineering Student
 base:      Da Nang, Vietnam
 OS:        Fedora Linux · Windows 11 · Kali(VM)
 focus:     backend · full-stack 
